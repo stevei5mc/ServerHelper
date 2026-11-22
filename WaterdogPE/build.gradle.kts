@@ -13,7 +13,7 @@ repositories {
 
 dependencies {
     api(project(":ServerHelper-Common"))
-    compileOnly("dev.waterdog.waterdogpe:waterdog:2.0.4-SNAPSHOT")
+    compileOnly(libs.wdpe)
 }
 
 tasks{
