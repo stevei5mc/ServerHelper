@@ -2,11 +2,6 @@ plugins {
     alias(libs.plugins.shadow)
 }
 
-java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
 repositories {
     maven("https://repo.waterdog.dev/main")
 }

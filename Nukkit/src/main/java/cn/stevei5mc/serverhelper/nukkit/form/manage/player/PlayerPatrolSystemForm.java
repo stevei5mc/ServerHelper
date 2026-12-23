@@ -1,6 +1,8 @@
-package cn.stevei5mc.serverhelper.nukkit.form.manage.players;
+package cn.stevei5mc.serverhelper.nukkit.form.manage.player;
 
+import cn.lanink.gamecore.form.element.ResponseElementButton;
 import cn.lanink.gamecore.form.windows.AdvancedFormWindowCustom;
+import cn.lanink.gamecore.form.windows.AdvancedFormWindowSimple;
 import cn.nukkit.Player;
 import cn.nukkit.Server;
 import cn.nukkit.form.element.*;
