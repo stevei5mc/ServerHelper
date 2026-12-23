@@ -13,8 +13,8 @@ subprojects {
 
     java {
         withJavadocJar()
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     repositories {
@@ -26,7 +26,7 @@ subprojects {
     }
 
     dependencies {
-        compileOnly("org.jetbrains:annotations:24.0.1")
+        compileOnly("org.jetbrains:annotations:26.1.0")
         compileOnly(rootProject.libs.lombok)
         annotationProcessor(rootProject.libs.lombok)
         testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
