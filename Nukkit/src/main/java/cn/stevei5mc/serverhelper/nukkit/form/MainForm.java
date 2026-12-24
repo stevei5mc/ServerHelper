@@ -3,7 +3,7 @@ package cn.stevei5mc.serverhelper.nukkit.form;
 import cn.lanink.gamecore.form.element.ResponseElementButton;
 import cn.lanink.gamecore.form.windows.AdvancedFormWindowSimple;
 import cn.nukkit.Player;
-import cn.stevei5mc.serverhelper.nukkit.form.manage.players.ManagePlayersForm;
+import cn.stevei5mc.serverhelper.nukkit.form.manage.player.ManagePlayersForm;
 import cn.stevei5mc.serverhelper.nukkit.form.manage.server.ManageServerForm;
 import org.jetbrains.annotations.NotNull;
 
