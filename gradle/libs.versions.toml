@@ -1,7 +1,7 @@
 [libraries]
-lombok = { module = "org.projectlombok:lombok", version = "1.18.42" }
-nukkit = { module = "cn.nukkit:nukkit", version = "1.0-20261109.225602-1253" }
-wdpe = { module = "dev.waterdog.waterdogpe:waterdog", version = "2.0.4-20261105.080012-156"}
+lombok = { module = "org.projectlombok:lombok", version = "1.18.48" }
+nukkit = { module = "cn.nukkit:nukkit", version = "1.0-20261208.235704-1254" }
+waterdogPE = { module = "dev.waterdog.waterdogpe:waterdog", version = "2.0.4-20261205.100351-160" }
 
 [plugins]
 shadow = { id = "com.gradleup.shadow", version = "8.3.9" }

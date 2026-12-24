@@ -26,7 +26,7 @@ subprojects {
     }
 
     dependencies {
-        compileOnly("org.jetbrains:annotations:24.0.1")
+        compileOnly("org.jetbrains:annotations:26.1.0")
         compileOnly(rootProject.libs.lombok)
         annotationProcessor(rootProject.libs.lombok)
         testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")

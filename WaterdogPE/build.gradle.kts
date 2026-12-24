@@ -8,7 +8,7 @@ repositories {
 
 dependencies {
     api(project(":ServerHelper-Common"))
-    compileOnly(libs.wdpe)
+    compileOnly(libs.waterdogPE)
 }
 
 tasks{
